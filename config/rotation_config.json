@@ -1,0 +1,97 @@
+{
+  "_comment": "Controls which coffees the Roaster's Choice rotation may assign. Edit this file, not the Python. The Daily Rotation walks roasters_choice_rotation one slot per cycle (cycle_days) starting at cycle_epoch; micro lot and decaf pools are derived live from Shopify tags. exclude_titles / display_names still apply.",
+  "cycle_days": 7,
+  "cycle_epoch": "2026-09-07",
+  "history_lookback_cycles": 2,
+  "product_type_for_coffee": "All Coffee",
+  "micro_lot_tags": [
+    "micro lot",
+    "microlot",
+    "rare coffee",
+    "90 point coffee"
+  ],
+  "decaf_tags": [
+    "decaf"
+  ],
+  "exclude_titles": [
+    "House Sampler",
+    "Best Of Gift Box",
+    "Honduras Marcala",
+    "Tidewater Reserve",
+    "Seasonal Blend"
+  ],
+  "force_include_titles": [],
+  "rotating_variant_markers": [
+    "rotating",
+    "roaster's choice",
+    "roasters choice"
+  ],
+  "rotating_product_markers": [
+    "the daily rotation",
+    "house coffee subscription",
+    "the origin club",
+    "the origin rotation"
+  ],
+  "micro_lot_markers": [
+    "micro lot",
+    "microlot"
+  ],
+  "decaf_request_markers": [
+    "decaf"
+  ],
+  "non_decaf_markers": [
+    "non-decaf",
+    "non decaf"
+  ],
+  "default_size": "12 oz",
+  "display_names": {
+    "_comment": "Short names for the sticker only.",
+    "Ember Reserve - Ethiopia Natural Process": "Ember Ethiopia",
+    "Ember Reserve, Ethiopia Natural Process": "Ember Ethiopia",
+    "Colombia Sugarcane Decaf": "Colombia Decaf",
+    "Ethiopia Yirgacheffe": "Ethiopia Yirg",
+    "House Classic Espresso": "Classic Espresso",
+    "House Signature Blend": "Signature Blend"
+  },
+  "_cycle_note": "cycle_epoch is a Monday and is slot 1. Each following Monday moves one slot down the list.",
+  "roasters_choice_rotation": [
+    {
+      "slot": "Midnight Dark Roast",
+      "coffees": [
+        "Midnight Dark Roast"
+      ]
+    },
+    {
+      "slot": "Single Origin",
+      "coffees": [
+        "Costa Rica Tarrazu",
+        "Ethiopia Yirgacheffe",
+        "Guatemala Atitlan"
+      ]
+    },
+    {
+      "slot": "Garden Blend",
+      "coffees": [
+        "Garden Blend"
+      ]
+    },
+    {
+      "slot": "House Signature Blend",
+      "coffees": [
+        "House Signature Blend"
+      ]
+    },
+    {
+      "slot": "Seasonal",
+      "coffees": [
+        "Seasonal Blend"
+      ]
+    },
+    {
+      "slot": "Organic Origins",
+      "coffees": [
+        "Organic Origins"
+      ]
+    }
+  ]
+}

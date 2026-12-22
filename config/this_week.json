@@ -1,0 +1,5 @@
+{
+  "_comment": "Optional hand picks. The newest entry that is not in the future and not older than max_age_days wins; null means automatic.",
+  "max_age_days": 10,
+  "weeks": []
+}

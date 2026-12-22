@@ -1,0 +1,312 @@
+{
+ "_note": "Every person, address and order here is made up.",
+ "orders": [
+  {
+   "id": 1,
+   "name": "ORD1001",
+   "financial_status": "paid",
+   "tags": "",
+   "customer": {
+    "id": 101,
+    "first_name": "Ada",
+    "last_name": "Example"
+   },
+   "shipping_address": {
+    "address1": "1 Sample St",
+    "address2": "",
+    "city": "Springfield",
+    "province_code": "IL",
+    "zip": "00000"
+   },
+   "line_items": [
+    {
+     "id": 10,
+     "quantity": 1,
+     "name": "The Daily Rotation - Rotating All Coffees (Non-Decaf) / Whole Bean",
+     "variant_title": "Rotating All Coffees (Non-Decaf) / Whole Bean"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "ORD1002",
+   "financial_status": "paid",
+   "tags": "",
+   "customer": {
+    "id": 102,
+    "first_name": "Ben",
+    "last_name": "Placeholder"
+   },
+   "shipping_address": {
+    "address1": "22 Test Ave",
+    "address2": "",
+    "city": "Shelbyville",
+    "province_code": "IL",
+    "zip": "00000"
+   },
+   "line_items": [
+    {
+     "id": 20,
+     "quantity": 2,
+     "name": "Midnight Dark Roast - 12 oz / Whole Bean",
+     "variant_title": "12 oz / Whole Bean"
+    },
+    {
+     "id": 21,
+     "quantity": 1,
+     "name": "Garden Blend - 12 oz / French Press",
+     "variant_title": "12 oz / French Press"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "ORD1003",
+   "financial_status": "paid",
+   "tags": "",
+   "customer": {
+    "id": 103,
+    "first_name": "Cleo",
+    "last_name": "Demo"
+   },
+   "shipping_address": {
+    "address1": "303 Fake Rd",
+    "address2": "",
+    "city": "Capital City",
+    "province_code": "IL",
+    "zip": "00000"
+   },
+   "line_items": [
+    {
+     "id": 30,
+     "quantity": 1,
+     "name": "The Daily Rotation - Rotating Micro Lot / Whole Bean",
+     "variant_title": "Rotating Micro Lot / Whole Bean"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "ORD1004",
+   "financial_status": "paid",
+   "tags": "",
+   "customer": {
+    "id": 104,
+    "first_name": "Dev",
+    "last_name": "Sample"
+   },
+   "shipping_address": null,
+   "line_items": [
+    {
+     "id": 40,
+     "quantity": 1,
+     "name": "House Classic Espresso - 5 lb / Whole Bean",
+     "variant_title": "5 lb / Whole Bean"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "ORD1005",
+   "financial_status": "paid",
+   "tags": "",
+   "customer": {
+    "id": 105,
+    "first_name": "Esme",
+    "last_name": "Mockingham"
+   },
+   "shipping_address": {
+    "address1": "5 Pretend Ln",
+    "address2": "",
+    "city": "Springfield",
+    "province_code": "IL",
+    "zip": "00000"
+   },
+   "line_items": [
+    {
+     "id": 50,
+     "quantity": 1,
+     "name": "The Daily Rotation - Rotating All Coffees (Non-Decaf) / Ground for Drip",
+     "variant_title": "Rotating All Coffees (Non-Decaf) / Ground for Drip"
+    },
+    {
+     "id": 51,
+     "quantity": 1,
+     "name": "Colombia Sugarcane Decaf - Ground for Auto Drip",
+     "variant_title": "Ground for Auto Drip"
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "title": "Midnight Dark Roast",
+   "status": "active",
+   "product_type": "All Coffee",
+   "tags": "coffee",
+   "variants": [
+    {
+     "inventory_management": null,
+     "inventory_policy": "continue",
+     "inventory_quantity": 0
+    }
+   ]
+  },
+  {
+   "title": "Costa Rica Tarrazu",
+   "status": "active",
+   "product_type": "All Coffee",
+   "tags": "coffee",
+   "variants": [
+    {
+     "inventory_management": null,
+     "inventory_policy": "continue",
+     "inventory_quantity": 0
+    }
+   ]
+  },
+  {
+   "title": "Ethiopia Yirgacheffe",
+   "status": "active",
+   "product_type": "All Coffee",
+   "tags": "coffee",
+   "variants": [
+    {
+     "inventory_management": null,
+     "inventory_policy": "continue",
+     "inventory_quantity": 0
+    }
+   ]
+  },
+  {
+   "title": "Guatemala Atitlan",
+   "status": "active",
+   "product_type": "All Coffee",
+   "tags": "coffee",
+   "variants": [
+    {
+     "inventory_management": null,
+     "inventory_policy": "continue",
+     "inventory_quantity": 0
+    }
+   ]
+  },
+  {
+   "title": "Garden Blend",
+   "status": "active",
+   "product_type": "All Coffee",
+   "tags": "coffee",
+   "variants": [
+    {
+     "inventory_management": null,
+     "inventory_policy": "continue",
+     "inventory_quantity": 0
+    }
+   ]
+  },
+  {
+   "title": "House Signature Blend",
+   "status": "active",
+   "product_type": "All Coffee",
+   "tags": "coffee",
+   "variants": [
+    {
+     "inventory_management": null,
+     "inventory_policy": "continue",
+     "inventory_quantity": 0
+    }
+   ]
+  },
+  {
+   "title": "House Classic Espresso",
+   "status": "active",
+   "product_type": "All Coffee",
+   "tags": "coffee",
+   "variants": [
+    {
+     "inventory_management": null,
+     "inventory_policy": "continue",
+     "inventory_quantity": 0
+    }
+   ]
+  },
+  {
+   "title": "Evening Blend",
+   "status": "active",
+   "product_type": "All Coffee",
+   "tags": "coffee",
+   "variants": [
+    {
+     "inventory_management": null,
+     "inventory_policy": "continue",
+     "inventory_quantity": 0
+    }
+   ]
+  },
+  {
+   "title": "Organic Origins",
+   "status": "active",
+   "product_type": "All Coffee",
+   "tags": "coffee",
+   "variants": [
+    {
+     "inventory_management": null,
+     "inventory_policy": "continue",
+     "inventory_quantity": 0
+    }
+   ]
+  },
+  {
+   "title": "Ember Reserve - Ethiopia Natural Process",
+   "status": "active",
+   "product_type": "All Coffee",
+   "tags": "micro lot",
+   "variants": [
+    {
+     "inventory_management": null,
+     "inventory_policy": "continue",
+     "inventory_quantity": 0
+    }
+   ]
+  },
+  {
+   "title": "Kenya Peaberry Reserve",
+   "status": "active",
+   "product_type": "All Coffee",
+   "tags": "micro lot",
+   "variants": [
+    {
+     "inventory_management": null,
+     "inventory_policy": "continue",
+     "inventory_quantity": 0
+    }
+   ]
+  },
+  {
+   "title": "Colombia Sugarcane Decaf",
+   "status": "active",
+   "product_type": "All Coffee",
+   "tags": "decaf",
+   "variants": [
+    {
+     "inventory_management": null,
+     "inventory_policy": "continue",
+     "inventory_quantity": 0
+    }
+   ]
+  },
+  {
+   "title": "Sumatra Lintong",
+   "status": "active",
+   "product_type": "All Coffee",
+   "tags": "coffee",
+   "variants": [
+    {
+     "inventory_management": "shopify",
+     "inventory_policy": "deny",
+     "inventory_quantity": 0
+    }
+   ]
+  }
+ ]
+}

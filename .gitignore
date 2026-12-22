@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+sa.json
+
+# Customer data and generated labels
+data/
+output/
+*.pdf
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Logs, OS, editors, tools
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
